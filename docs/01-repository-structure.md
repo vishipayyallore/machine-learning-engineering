@@ -1,46 +1,68 @@
 # Repository Structure
 
-This document is the structure reference for Swamy PKV's personal
-Customer Churn Prediction ML project.
+This document captures the preferred long-term structure for Swamy PKV's
+personal ML learning repository, with clear separation between learning
+artifacts and reusable code.
 
-## Core project layout
+## Recommended learning-repo layout
 
 ```text
 machine-learning-engineering/
-├── data/
-│   ├── 01-raw/          # Immutable source datasets (read-only)
-│   ├── 02-interim/      # Cleaned intermediate outputs
-│   └── 03-processed/    # Model-ready datasets
-├── notebooks/           # Numbered workflow notebooks (01_ to 05_, final)
 ├── src/
-│   ├── data_preprocessing/
+│   ├── common/
+│   ├── preprocessing/
 │   ├── feature_engineering/
 │   ├── modeling/
-│   └── evaluation/
-├── models/              # Serialized artifacts (best_model.pkl, scaler.pkl)
-├── reports/
-│   └── figures/         # Exported report visuals
-├── tests/               # Pytest suite for src modules
-├── tools/
-│   ├── psscripts/       # Reusable PowerShell utilities
-│   └── pyscripts/       # Reusable Python utilities
-└── docs/                # Project documentation
+│   ├── evaluation/
+│   └── visualization/
+├── modules/
+│   ├── 01-python-for-ml/
+│   ├── 02-math-foundations/
+│   ├── 03-data-preprocessing/
+│   ├── 04-regression/
+│   ├── 05-classification/
+│   ├── 06-decision-trees/
+│   ├── 07-random-forests/
+│   ├── 08-ensemble-learning/
+│   ├── 09-clustering/
+│   ├── 10-association-rules/
+│   ├── 11-dimensionality-reduction/
+│   ├── 12-model-selection/
+│   ├── 13-feature-engineering/
+│   ├── 14-nlp/
+│   ├── 15-deep-learning/
+│   ├── 16-mlops/
+│   └── 17-deployment/
+├── projects/
+├── datasets/
+├── notes/
+├── docs/
+└── tests/
 ```
+
+## Current capstone implementation notes
+
+- `src/` is reserved for reusable Python packages and modules.
+- Learning-path notebooks, notes, exercises, and experiments belong under
+  `modules/`, not `src/`.
+- Project-specific data flows should remain explicit and traceable:
+  raw -> interim -> processed.
+- Treat immutable source data as read-only whenever the project defines a
+  raw-data directory.
 
 ## Governance and assistant support folders
 
 ```text
 machine-learning-engineering/
-├── .github/             # Workflows, templates, prompts, canonical skills
-├── .cursor/             # Rules, mirrored skills, Cursor agents
-├── .copilot/            # Copilot settings
-├── .claude/             # Optional Claude-specific local add-ons
-└── CLAUDE.md            # Repository assistant entry point
+├── .github/
+├── .cursor/
+├── .copilot/
+├── .claude/
+└── CLAUDE.md
 ```
 
 ## Notes
 
-- Treat `data/01-raw/` as immutable source material.
-- Keep `tools/` for maintenance/utilities only, not modelling pipeline code.
 - Keep `.github/skills/` and `.cursor/skills/` mirrored in the same commit.
 - Keep `.github/agents/` and `.cursor/agents/` mirrored in the same commit.
+- Keep repository wording Swamy-only and personal-learning focused.

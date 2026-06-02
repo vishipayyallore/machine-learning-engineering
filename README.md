@@ -1,20 +1,19 @@
-# Customer Churn Prediction - ML Engineering
+# Machine Learning Engineering
 
 ![Python](https://img.shields.io/badge/Python-3.12+-blue)
-![Project](https://img.shields.io/badge/Project-Customer%20Churn-success)
+![Project](https://img.shields.io/badge/Project-Machine%20Learning%20Engineering-success)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 ![Environment](https://img.shields.io/badge/OS-Windows%20%2B%20PowerShell-informational)
 
 ## Overview
 
-This repository contains Swamy PKV's M.Sc. DSAI (Trimester 2) Advanced
-Apex Project for customer churn prediction. It focuses on an end-to-end,
-experimentation-first machine learning workflow using the IBM Telco
-Customer Churn dataset.
+This repository contains Swamy PKV's personal M.Sc. DSAI (Trimester 2)
+machine learning engineering workspace. It focuses on structured,
+experimentation-first learning across the ML lifecycle.
 
-The project goal is to build a reliable churn prediction pipeline with
-strong business interpretation, with recall as the primary optimization
-priority.
+I use this repository to build strong foundations and practical
+implementation depth across preprocessing, feature engineering, modelling,
+evaluation, and workflow discipline.
 
 ## Disclaimer - Personal Learning Scope (Swamy Only)
 
@@ -30,17 +29,18 @@ Swamy is learning through multiple sources, including:
 - Video courses
 
 Some governance and support files were brought from another repository
-and then customized for this repository's customer churn project context.
+and then customized for this repository's machine-learning-engineering
+context.
 
-## Project Scope
+## Repository Scope
 
 ### In Scope
 
-- Customer churn prediction using the IBM Telco Customer Churn dataset
-- Logistic Regression baseline
-- Decision Tree and Random Forest benchmarking
-- GridSearchCV-based tuning for selected models
-- Business-focused model interpretation (customer retention impact)
+- Topic-based machine learning learning modules
+- End-to-end project implementations under `projects/`
+- Reusable Python modules under `src/`
+- Evaluation-driven experimentation and documentation
+- Personal reflections and concept notes
 
 ### Out of Scope
 
@@ -66,52 +66,56 @@ machine-learning-engineering/
 └── tools/
 ```
 
-### Planned ML workflow layout (project target)
+### Preferred long-term layout (separation of concerns)
 
-- `data/01-raw/` (immutable source data)
-- `data/02-interim/` (cleaned intermediate artifacts)
-- `data/03-processed/` (model-ready datasets)
-- `notebooks/` (numbered workflow notebooks)
-- `src/` (reusable preprocessing, feature, modelling, and evaluation
-  modules)
-- `models/` (serialized best model and scaler)
-- `reports/figures/` (report visuals)
-- `tests/` (pytest validation for `src/`)
+I keep learning content and reusable code separate:
 
-## Dataset
+- `modules/` for topic-wise learning artifacts (notes, notebooks,
+  exercises, and experiments)
+- `projects/` for end-to-end project implementations
+- `src/` for reusable Python modules/packages
+- `tests/` for unit/integration tests for reusable code
+- `datasets/` for dataset assets and references
+- `docs/` for structured concept notes and documentation
+- `notes/` for quick reflections and working study notes
 
-- **Dataset:** IBM Telco Customer Churn
-- **Source:** [Kaggle - blastchar/telco-customer-churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
-- **Primary loader policy:** use
-  `kagglehub.dataset_download("blastchar/telco-customer-churn")` inside
-  notebooks
-- **Local Excel file note:** `data/01-raw/Telco_customer_churn.xlsx` is
-  treated as an offline snapshot, not the
-  primary loading path
+In this structure, `src/` is never used as a topic index. Topic progression
+belongs in `modules/` so the intent is explicit.
+
+When a project needs staged data handling, I keep a governed lifecycle with
+raw, interim, and processed data layers.
+
+## Datasets
+
+- Dataset selection varies by module and project goal.
+- I document source links and licensing notes alongside each dataset.
+- When notebook workflows depend on downloaded data, I keep loader steps
+  explicit and reproducible.
+- Local snapshot files, when used, are treated as references rather than
+  hidden dependencies.
 
 ## Workflow
 
-The project workflow follows this sequence:
+I follow this sequence for each module or project:
 
-1. Data understanding and quality inspection
-2. Data preprocessing (missing values, typing, encoding strategy)
-3. Feature engineering with business rationale
-4. Model training and tuning
-5. Evaluation and comparison using recall-first criteria
-6. Consolidation in a final notebook/report package
+1. Problem framing and objective definition
+2. Data understanding and quality inspection
+3. Data preprocessing and feature engineering
+4. Model building and tuning
+5. Evaluation, interpretation, and comparison
+6. Reflection notes and reproducible packaging
 
 ## Evaluation Focus
 
-The model assessment tracks:
+I track model assessment with:
 
-- Recall (priority metric)
+- Recall
 - F1-score
 - ROC-AUC
 - Accuracy
 - Confusion matrix interpretation
 
-Target performance is aligned to project guidance (Accuracy 75-85%,
-Recall >= 70%, F1 >= 70%, ROC-AUC >= 0.75).
+Metric priorities and thresholds depend on the specific project use case.
 
 ## Environment Setup (PowerShell)
 

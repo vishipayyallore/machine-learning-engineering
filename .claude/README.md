@@ -43,8 +43,9 @@ maintaining divergent definitions.
 
 ## Keep context aligned
 
-This repository is a customer churn prediction capstone workspace, not a
-deployed enterprise platform. Keep helper content aligned to this project.
+This repository is a personal machine-learning-engineering workspace, not
+a deployed enterprise platform. Keep helper content aligned to this
+repository.
 
 Where visual explanation improves clarity, prefer Mermaid diagrams plus an
 ASCII fallback so the idea remains readable in plain-text contexts.

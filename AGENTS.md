@@ -1,7 +1,7 @@
 # Agent Instructions (Index)
 
-This repository is Swamy PKV's personal customer churn prediction learning
-workspace for M.Sc. DSAI (Trimester 2).
+This repository is Swamy PKV's personal machine-learning-engineering
+learning workspace for M.Sc. DSAI (Trimester 2).
 
 ## Scope
 
